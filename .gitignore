@@ -1,0 +1,9 @@
+cancer_data.zip
+cancer_files/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
